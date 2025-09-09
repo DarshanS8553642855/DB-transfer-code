@@ -3,19 +3,19 @@ import psycopg2
 
 # Connect to MariaDB
 maria_conn = pymysql.connect(
-    host='kinara-uat-llms-frappe.cgzebqewkzym.ap-south-1.rds.amazonaws.com',
-    user='kinara_rw_private_nw',
-    password='wMxwe6dot5',
-    database='_475da773ab8e3fb1'
+    host='.rds.amazonaws.com',
+    user='**********_nw',
+    password='************dot5',
+    database='****8e3fb1'
 )
 maria_cursor = maria_conn.cursor()
 
 # Connect to PostgreSQL
 postgres_conn = psycopg2.connect(
-    host='database-1.cr8kkoia8urp.ap-south-1.rds.amazonaws.com',
-    database='darshan_db',
-    user='postgres',
-    password='J5zx*gW95z&='
+    host='********rds.amazonaws.com',
+    database='da888888n_db',
+    user='tgres',
+    password='J5zx***5z&='
 )
 postgres_cursor = postgres_conn.cursor()
 
